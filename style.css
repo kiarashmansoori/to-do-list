@@ -1,0 +1,93 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  width: 600px;
+}
+.hedaer {
+  text-align: center;
+  background-color: rgb(255, 166, 0);
+  padding: 25px;
+  color: white;
+}
+.hedaer h2 {
+  font-size: 38px;
+  margin: 20px;
+}
+.hedaer input {
+  width: 75%;
+  border: none;
+  outline: none;
+  padding: 10px;
+  float: left;
+}
+
+.hedaer button {
+  width: 25%;
+  float: right;
+  padding: 10px;
+  border: none;
+  cursor: pointer;
+  color: gray;
+}
+button:hover {
+  background-color: rgb(198, 198, 198);
+}
+.hedaer::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+ul {
+  max-height: 300px;
+  overflow-y: auto;
+  list-style-type: none;
+}
+ul li {
+  cursor: pointer;
+  position: relative;
+  padding: 12px 8px 12px 40px;
+  background-color: #eee;
+  transition: 0.3s;
+  user-select: none;
+}
+ul li:hover {
+  background-color: rgb(205, 204, 204);
+}
+ul li span {
+  position: absolute;
+  right: 15px;
+  display: none;
+}
+ul li:hover span {
+  display: inline-block;
+}
+ul li span i:hover {
+  color: red;
+}
+ul li.done {
+  background-color: #979595;
+  color: white;
+  text-decoration: line-through;
+}
+ul li.done::before {
+  content: "";
+  width: 8px;
+  height: 16px;
+  position: absolute;
+  left: 15px;
+  top: 8px;
+  border-color: white;
+  border-style: solid;
+  border-width: 0px 2px 2px 0px;
+  transform: rotate(45deg);
+}
